@@ -1,0 +1,48 @@
+# Geotecnia1 — Sobral
+
+> Geotechnical engineering services in Sobral, Brasil.
+
+## Services
+- [Cbr Viario](https://sobral.geotecnia1.org/cbr-viario/)
+- [Colunas Brita](https://sobral.geotecnia1.org/colunas-brita/)
+- [Densidade Cone Areia](https://sobral.geotecnia1.org/densidade-cone-areia/)
+- [Ensaio Cpt](https://sobral.geotecnia1.org/ensaio-cpt/)
+- [Ensaio Placa Carga](https://sobral.geotecnia1.org/ensaio-placa-carga/)
+- [Escavacoes](https://sobral.geotecnia1.org/escavacoes/)
+- [Escavacoes Profundas](https://sobral.geotecnia1.org/escavacoes-profundas/)
+- [Estabilidade Taludes](https://sobral.geotecnia1.org/estabilidade-taludes/)
+- [Estacas](https://sobral.geotecnia1.org/estacas/)
+- [Fundacoes](https://sobral.geotecnia1.org/fundacoes/)
+- [Geofisica](https://sobral.geotecnia1.org/geofisica/)
+- [Geotecnia Viaria](https://sobral.geotecnia1.org/geotecnia-viaria/)
+- [Granulometria](https://sobral.geotecnia1.org/granulometria/)
+- [Injecoes](https://sobral.geotecnia1.org/injecoes/)
+- [Investigacao](https://sobral.geotecnia1.org/investigacao/)
+- [Isolamento Sismico](https://sobral.geotecnia1.org/isolamento-sismico/)
+- [Lab In Situ](https://sobral.geotecnia1.org/lab-in-situ/)
+- [Laboratorio](https://sobral.geotecnia1.org/laboratorio/)
+- [Limites Atterberg](https://sobral.geotecnia1.org/limites-atterberg/)
+- [Liquefacao](https://sobral.geotecnia1.org/liquefacao/)
+- [Masw](https://sobral.geotecnia1.org/masw/)
+- [Melhoramento](https://sobral.geotecnia1.org/melhoramento/)
+- [Microzoneamento Sismico](https://sobral.geotecnia1.org/microzoneamento-sismico/)
+- [Monitoramento Escavacoes](https://sobral.geotecnia1.org/monitoramento-escavacoes/)
+- [Pavimento Flexivel](https://sobral.geotecnia1.org/pavimento-flexivel/)
+- [Pavimento Rigido](https://sobral.geotecnia1.org/pavimento-rigido/)
+- [Pocos Inspecao](https://sobral.geotecnia1.org/pocos-inspecao/)
+- [Radiers](https://sobral.geotecnia1.org/radiers/)
+- [Refracao Sismica](https://sobral.geotecnia1.org/refracao-sismica/)
+- [Resistividade](https://sobral.geotecnia1.org/resistividade/)
+- [Sapatas](https://sobral.geotecnia1.org/sapatas/)
+- [Sismica](https://sobral.geotecnia1.org/sismica/)
+- [Sondagens Spt](https://sobral.geotecnia1.org/sondagens-spt/)
+- [Taludes](https://sobral.geotecnia1.org/taludes/)
+- [Triaxial](https://sobral.geotecnia1.org/triaxial/)
+- [Tuneis Solo Mole](https://sobral.geotecnia1.org/tuneis-solo-mole/)
+
+## Contact
+- Website: https://sobral.geotecnia1.org/
+
+## About
+This site provides geotechnical engineering services in Sobral, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
